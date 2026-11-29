@@ -15,7 +15,7 @@ Practical cybersecurity learning, web application security research, penetration
 | Types                 | View                                  |
 | --------------------- | ------------------------------------- |
 | PortSwigger           | [[PortSwigger - Labs/index\|View]]    |
-| HackTheBox - | [[HackTheBox - Machines/index\|View]] |
+| HackTheBox            | [[HackTheBox - Machines/index\|View]] |
 | OverTheWire           | [[OverTheWire/index\|View]]           |
 
 
