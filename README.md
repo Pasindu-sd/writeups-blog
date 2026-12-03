@@ -9,12 +9,12 @@ Practical cybersecurity learning, web application security research, penetration
 
 ## Writeups
 
-| Types            |     |     |
-| ---------------- | --- | --- |
-| PortSwigger      |     |     |
-| HackTheBox       |     |     |
-| OverTheWire      |     |     |
-| Metasploitable 2 |     |     |
+| Types            |
+| ---------------- |
+| PortSwigger      |
+| HackTheBox       |
+| OverTheWire      |
+| Metasploitable 2 |
 
 
 ---

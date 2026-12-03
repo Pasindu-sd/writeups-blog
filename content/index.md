@@ -12,12 +12,12 @@ Practical cybersecurity learning, web application security research, penetration
 
 ## Writeups
 
-| Types            |     | View                                    |
-| ---------------- | --- | --------------------------------------- |
-| PortSwigger      |     | [[PortSwigger - Labs/index\|View]]      |
-| HackTheBox       |     | [[HackTheBox - Machines/index\|View]]   |
-| OverTheWire      |     | [[OverTheWire/index\|View]]             |
-| Metasploitable 2 |     | [[content/Metasploitable2/index\|View]] |
+| Types            |     |     |     | View                                    |
+| ---------------- | --- | --- | --- | --------------------------------------- |
+| PortSwigger      |     |     |     | [[PortSwigger - Labs/index\|View]]      |
+| HackTheBox       |     |     |     | [[HackTheBox - Machines/index\|View]]   |
+| OverTheWire      |     |     |     | [[OverTheWire/index\|View]]             |
+| Metasploitable 2 |     |     |     | [[content/Metasploitable2/index\|View]] |
 
 
 ---
