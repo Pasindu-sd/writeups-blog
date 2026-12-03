@@ -1,5 +1,6 @@
 
-![[ChatGPT Image Jul 5, 2026, 04_11_07 PM.png]]
+<img width="1672" height="941" alt="ChatGPT Image Jul 5, 2026, 04_11_07 PM" src="https://github.com/user-attachments/assets/9ab8a4c9-cede-42f9-b877-570476587db8" />
+
 
 # Cybersecurity Research & Writeups
 
