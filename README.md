@@ -1,17 +1,44 @@
-# Quartz v4
 
-> “[One] who works with the door open gets all kinds of interruptions, but [they] also occasionally gets clues as to what the world is and what might be important.” — Richard Hamming
+![[ChatGPT Image Jul 5, 2026, 04_11_07 PM.png]]
 
-Quartz is a set of tools that helps you publish your [digital garden](https://jzhao.xyz/posts/networked-thought) and notes as a website for free.
+# Cybersecurity Research & Writeups
 
-🔗 Read the documentation and get started: https://quartz.jzhao.xyz/
+Practical cybersecurity learning, web application security research, penetration testing notes, and hands-on lab writeups.
 
-[Join the Discord Community](https://discord.gg/cRFFHYye7t)
+---
 
-## Sponsors
+## Writeups
 
-<p align="center">
-  <a href="https://github.com/sponsors/jackyzha0">
-    <img src="https://cdn.jsdelivr.net/gh/jackyzha0/jackyzha0/sponsorkit/sponsors.svg" />
-  </a>
-</p>
+| Types            |     | View                                    |
+| ---------------- | --- | --------------------------------------- |
+| PortSwigger      |     | [[PortSwigger - Labs/index\|View]]      |
+| HackTheBox       |     | [[HackTheBox - Machines/index\|View]]   |
+| OverTheWire      |     | [[OverTheWire/index\|View]]             |
+| Metasploitable 2 |     | [[content/Metasploitable2/index\|View]] |
+
+
+---
+
+## Areas of Interest
+
+- Web Application Security
+- Ethical Hacking
+- Active Directory
+- Red Teaming
+- Blue Team Operations
+- Security Research
+
+---
+
+## Content
+
+- PortSwigger Writeups
+- Exploitation Techniques
+- Burp Suite Tutorials
+- Security Tools
+- CTF Notes
+- Personal Projects
+
+---
+
+> Building skills through practical experimentation and continuous learning.
