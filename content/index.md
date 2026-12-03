@@ -1,5 +1,5 @@
 ---
-title: "Pasindu Sandeepa"
+title: Pasindu Sandeepa D Wijesinghe
 date: 2025-04-13
 ---
 ![[ChatGPT Image Jul 5, 2026, 04_11_07 PM.png]]
@@ -12,11 +12,12 @@ Practical cybersecurity learning, web application security research, penetration
 
 ## Writeups
 
-| Types                 | View                                  |
-| --------------------- | ------------------------------------- |
-| PortSwigger           | [[PortSwigger - Labs/index\|View]]    |
-| HackTheBox            | [[HackTheBox - Machines/index\|View]] |
-| OverTheWire           | [[OverTheWire/index\|View]]           |
+| Types            |     | View                                    |
+| ---------------- | --- | --------------------------------------- |
+| PortSwigger      |     | [[PortSwigger - Labs/index\|View]]      |
+| HackTheBox       |     | [[HackTheBox - Machines/index\|View]]   |
+| OverTheWire      |     | [[OverTheWire/index\|View]]             |
+| Metasploitable 2 |     | [[content/Metasploitable2/index\|View]] |
 
 
 ---
