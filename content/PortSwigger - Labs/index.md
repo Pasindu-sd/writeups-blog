@@ -79,9 +79,9 @@ Welcome to my personal cybersecurity knowledge base, where I document practical 
 | ---------------------------- | ---------------------------------------------------------------------------------------------- |
 | Essential Skills             | [[PortSwigger - Labs/Essential skills/index\|View]]                                           |
 | PortSwigger Lab Writeups     | [[PortSwigger - Labs/index\|View]]                                                            |
-| Practical Exploitation Notes | [[index\|View]]                                                                                |
-| Security Research            | [[index\|View]]                                                                                |
-| Tips & Tricks                | [[index\|View]]                                                                                |
+| Practical Exploitation Notes | [[content/PortSwigger - Labs/index\|View]]                                                                                |
+| Security Research            | [[content/PortSwigger - Labs/index\|View]]                                                                                |
+| Tips & Tricks                | [[content/PortSwigger - Labs/index\|View]]                                                                                |
 
 ---
 
