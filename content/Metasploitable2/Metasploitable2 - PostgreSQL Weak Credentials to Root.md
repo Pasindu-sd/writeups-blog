@@ -1,7 +1,8 @@
-# Metasploitable2 — PostgreSQL Weak Credentials to Root
+# Metasploitable2 - PostgreSQL Weak Credentials to Root
 
 Dec 23, 2026 · @Pasindu
 
+![[Pasted image 20261223232847.png]]
 ## Summary
 
 Gaining a foothold on Metasploitable2 through PostgreSQL’s default credentials, executing code as the database’s OS user via PostgreSQL’s dynamic shared-library loading, then escalating to root through a misconfigured SUID `nmap` binary running a legacy interactive mode.
